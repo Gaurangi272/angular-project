@@ -1,0 +1,20 @@
+.pc-header {
+    /* background: black; */
+    color: white;
+    min-height: 60px;
+    border-bottom: 1px solid rgb(240, 240, 240);
+    position: fixed;
+    left: 220px;
+    right: 0;
+    z-index: 1025;
+    display: flex;
+    ul{
+      margin-bottom: 0;  
+    }
+}
+.header-wrapper {
+    display: flex;
+    padding: 0 25px 0 12px;
+    flex-grow: 1;
+    justify-content: space-between;
+}

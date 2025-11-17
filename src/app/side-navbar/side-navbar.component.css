@@ -1,0 +1,30 @@
+@media (min-width: 768px) { /* Applies to md (medium) screens and up */
+    .navbar {
+        width: 250px; /* Set a desired width */
+        height: 100vh;
+        position: fixed; /* Fixes the navbar to the side */
+        top: 0;
+        left: 0;
+        align-items: flex-start; /* Aligns items to the start */
+    }
+    /* Add padding to the body to prevent content from overlapping the fixed navbar */
+    body {
+        padding-left: 250px;
+    }
+    .navbar-collapse{
+        align-items: flex-start;
+    }
+}
+
+.navbar .navbar-nav .nav-link {
+    padding: 10px 0; /* Adjust link padding for vertical display */
+    /* color: white !important; */
+}
+.textDec{
+    font-size: smaller;
+}
+#verticalNavbar {
+      min-height: 100vh;
+      width: 220px;
+    }
+
